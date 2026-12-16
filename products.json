@@ -30,6 +30,21 @@
     "marge": "17.9%"
   },
   {
+    "id": "18222",
+    "image": "no_image.png",
+    "code": "39A5+",
+    "nom": "BATTERIE VARTA AGM 95AH",
+    "reference": "L5D AGM",
+    "categorie": "Allumage / préchauffage",
+    "prix_achat": 2629.0,
+    "prix_vente": 3200.0,
+    "stock": 1.0,
+    "unite": "Pc",
+    "lien_details": "https://www.riampa-auto.com/auto-amine/admin/products/view/18222",
+    "lien_image": "https://www.riampa-auto.com/auto-amine/assets/uploads/no_image.png",
+    "marge": "21.7%"
+  },
+  {
     "id": "10282",
     "image": "no_image.png",
     "code": "39G14",
@@ -203,7 +218,7 @@
     "categorie": "Allumage / préchauffage",
     "prix_achat": 2570.0,
     "prix_vente": 3000.0,
-    "stock": 1.0,
+    "stock": 0.0,
     "unite": "Pc",
     "lien_details": "https://www.riampa-auto.com/auto-amine/admin/products/view/16227",
     "lien_image": "https://www.riampa-auto.com/auto-amine/assets/uploads/no_image.png",
