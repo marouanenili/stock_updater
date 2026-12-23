@@ -302,17 +302,17 @@
   {
     "id": "10750",
     "image": "no_image.png",
-    "code": "S5A08",
+    "code": "S5A08.",
     "nom": "BATTERIE VARTA AGM L3D AGM",
     "reference": "L3D AGM BO",
     "categorie": "Allumage / préchauffage",
-    "prix_achat": 1740.0,
+    "prix_achat": 1794.0,
     "prix_vente": 2100.0,
-    "stock": 0.0,
+    "stock": 2.0,
     "unite": "Pc",
     "lien_details": "https://www.riampa-auto.com/auto-amine/admin/products/view/10750",
     "lien_image": "https://www.riampa-auto.com/auto-amine/assets/uploads/no_image.png",
-    "marge": "20.6%"
+    "marge": "17.0%"
   },
   {
     "id": "17400",
